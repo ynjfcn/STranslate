@@ -1,7 +1,7 @@
 # 从命令行参数获取版本号,如果未提供则使用默认值
 param(
     [string]$Version = "2.0.0",
-    [string]$RepoUrl = "https://github.com/STranslate/STranslate"
+    [string]$RepoUrl = "https://github.com/ynjfcn/STranslate"
 )
 
 $ErrorActionPreference = "Stop"
